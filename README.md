@@ -31,20 +31,20 @@ GenieBot/
 
 ### Windows (one command):
 ```cmd
-curl -L -o install.bat https://raw.githubusercontent.com/YOUR_REPO/main/install.bat && install.bat
+curl -L -o install.bat https://raw.githubusercontent.com/Mrcutekiller/GenieBot/master/install.bat && install.bat
 ```
 
 Or manually:
 ```cmd
-git clone https://github.com/YOUR_REPO.git
-cd ai-angent
+git clone https://github.com/Mrcutekiller/GenieBot.git
+cd GenieBot
 install.bat
 ```
 
 ### Mac/Linux:
 ```bash
-git clone https://github.com/YOUR_REPO.git
-cd ai-angent
+git clone https://github.com/Mrcutekiller/GenieBot.git
+cd GenieBot
 chmod +x setup.sh && ./setup.sh
 ```
 
