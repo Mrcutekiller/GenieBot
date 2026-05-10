@@ -1,0 +1,12 @@
+.env
+.env.local
+credentials/
+data/
+output/
+logs/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+venv/
+node_modules/

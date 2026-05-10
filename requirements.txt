@@ -1,0 +1,29 @@
+# Core
+requests>=2.31.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# AI & LLM
+openai>=1.12.0
+anthropic>=0.18.0
+
+# Telegram
+python-telegram-bot>=20.0
+
+# Browser Automation
+playwright>=1.41.0
+selenium>=4.18.0
+
+# YouTube/TikTok APIs
+google-api-python-client>=2.120.0
+tiktok-api>=0.0.6
+
+# Data & Storage
+pandas>=2.2.0
+
+# Utilities
+asyncio>=3.4.3
+aiohttp>=3.9.0
+schedule>=1.2.0
+Pillow>=10.2.0
+python-dateutil>=2.8.2
